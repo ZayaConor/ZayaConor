@@ -9,6 +9,14 @@ Estou fazendo a transição para **tecnologia e automação**: curso Técnico em
 - Automação: automação industrial, automação com IA (N8N), IoT e casa inteligente
 - Segurança: fundamentos de segurança cibernética (Cisco)
 
+### 🚀 Projetos
+| Projeto | O que faz | Tecnologias |
+|---|---|---|
+| [calculadora-enlace-gpon](https://github.com/ZayaConor/calculadora-enlace-gpon) | Calcula o orçamento de potência de um enlace FTTH/GPON e diz se o sinal chega na ONT | Python, testes |
+| [monitor-de-rede](https://github.com/ZayaConor/monitor-de-rede) | Faz ping em hosts, mede a latência, salva o histórico em CSV e alerta quedas | Python, redes, CSV |
+| [ordens-de-servico](https://github.com/ZayaConor/ordens-de-servico) | Controle de ordens de serviço de instalação e reparo | Python, POO, SQLite |
+| [casa-inteligente-esp32](https://github.com/ZayaConor/casa-inteligente-esp32) | Sensor de temperatura, relé e página web pelo Wi-Fi, com modo automático | ESP32, C++, IoT |
+
 ### 📜 Certificados
 | Área | Certificados |
 |---|---|
