@@ -6,12 +6,15 @@ Estou fazendo a transição para **tecnologia e automação**: curso Técnico em
 ### 🔧 O que eu faço / estudo
 - Redes: FTTH/GPON, LAN/WAN/Wi-Fi, ONT/HGU, diagnóstico de falhas em campo
 - Programação: Python, programação orientada a objetos, HTML, CSS e JavaScript
-- Automação: automação industrial, automação com IA (N8N), IoT e casa inteligente
+- Automação: CLP e lógica ladder, Modbus TCP, supervisório, automação com IA (N8N), IoT e casa inteligente
 - Segurança: fundamentos de segurança cibernética (Cisco)
 
 ### 🚀 Projetos
 | Projeto | O que faz | Tecnologias |
 |---|---|---|
+| [diagnostico-pon-gpon](https://github.com/ZayaConor/diagnostico-pon-gpon) | Lê a lista de ONTs da OLT e aponta se a falha está no tronco, na CTO ou no drop, com ordens de serviço por prioridade | Python, GPON, testes |
+| [supervisorio-modbus-tanque](https://github.com/ZayaConor/supervisorio-modbus-tanque) | Supervisório com Modbus TCP feito do zero: CLP simulado controla o nível de um tanque, com alarmes e histórico | Python, Modbus TCP, sockets |
+| [simulador-clp-esteira](https://github.com/ZayaConor/simulador-clp-esteira) | CLP simulado com lógica ladder (selo, TON, CTU) controlando uma esteira de embalagem, com emergência e alarme | Python, CLP, ladder |
 | [calculadora-enlace-gpon](https://github.com/ZayaConor/calculadora-enlace-gpon) | Calcula o orçamento de potência de um enlace FTTH/GPON e diz se o sinal chega na ONT | Python, testes |
 | [monitor-de-rede](https://github.com/ZayaConor/monitor-de-rede) | Faz ping em hosts, mede a latência, salva o histórico em CSV e alerta quedas | Python, redes, CSV |
 | [ordens-de-servico](https://github.com/ZayaConor/ordens-de-servico) | Controle de ordens de serviço de instalação e reparo | Python, POO, SQLite |
