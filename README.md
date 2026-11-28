@@ -12,6 +12,7 @@ Estou fazendo a transição para **tecnologia e automação**: curso Técnico em
 ### 🚀 Projetos
 | Projeto | O que faz | Tecnologias |
 |---|---|---|
+| [detector-presenca-wifi-esp32](https://github.com/ZayaConor/detector-presenca-wifi-esp32) | Radar Wi-Fi: detecta movimento pelo CSI do Wi-Fi, sem câmera, com página de radar e respiração (experimental, diagnóstico documentado) | ESP32, C++, Wi-Fi CSI, Python |
 | [diagnostico-pon-gpon](https://github.com/ZayaConor/diagnostico-pon-gpon) | Lê a lista de ONTs da OLT e aponta se a falha está no tronco, na CTO ou no drop, com ordens de serviço por prioridade | Python, GPON, testes |
 | [supervisorio-modbus-tanque](https://github.com/ZayaConor/supervisorio-modbus-tanque) | Supervisório com Modbus TCP feito do zero: CLP simulado controla o nível de um tanque, com alarmes e histórico | Python, Modbus TCP, sockets |
 | [simulador-clp-esteira](https://github.com/ZayaConor/simulador-clp-esteira) | CLP simulado com lógica ladder (selo, TON, CTU) controlando uma esteira de embalagem, com emergência e alarme | Python, CLP, ladder |
