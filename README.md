@@ -7,11 +7,13 @@ Estou fazendo a transição para **tecnologia e automação**: curso Técnico em
 - Redes: FTTH/GPON, LAN/WAN/Wi-Fi, ONT/HGU, diagnóstico de falhas em campo
 - Programação: Python, programação orientada a objetos, HTML, CSS e JavaScript
 - Automação: CLP e lógica ladder, Modbus TCP, supervisório, automação com IA (N8N), IoT e casa inteligente
+- 3D na web: Three.js (mapa interativo de casa inteligente)
 - Segurança: fundamentos de segurança cibernética (Cisco)
 
 ### 🚀 Projetos
 | Projeto | O que faz | Tecnologias |
 |---|---|---|
+| [casa-digital-idoso](https://github.com/ZayaConor/casa-digital-idoso) · [▶ ver online](https://zayaconor.github.io/casa-digital-idoso/) | Mapa 3D de monitoramento de idoso sem câmera: mostra o cômodo onde a pessoa está, simula queda, Alexa pergunta se está tudo bem e avisa a família | JavaScript, Three.js, IoT |
 | [detector-presenca-wifi-esp32](https://github.com/ZayaConor/detector-presenca-wifi-esp32) | Radar Wi-Fi: detecta movimento pelo CSI do Wi-Fi, sem câmera, com página de radar e respiração (experimental, diagnóstico documentado) | ESP32, C++, Wi-Fi CSI, Python |
 | [diagnostico-pon-gpon](https://github.com/ZayaConor/diagnostico-pon-gpon) | Lê a lista de ONTs da OLT e aponta se a falha está no tronco, na CTO ou no drop, com ordens de serviço por prioridade | Python, GPON, testes |
 | [supervisorio-modbus-tanque](https://github.com/ZayaConor/supervisorio-modbus-tanque) | Supervisório com Modbus TCP feito do zero: CLP simulado controla o nível de um tanque, com alarmes e histórico | Python, Modbus TCP, sockets |
